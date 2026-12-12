@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6f9ccc271f9cf04172ddcd7c1dbf9d47",
+    "content-hash": "eeef668d4c2e6ac36c2ab3e7a02b7e4b",
     "packages": [
         {
             "name": "bower-asset/inputmask",
@@ -3801,16 +3801,16 @@
         },
         {
             "name": "sil-org/idp-id-broker-php-client",
-            "version": "4.15.1",
+            "version": "4.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sil-org/idp-id-broker-php-client.git",
-                "reference": "6d1755d446ea4cb0fe0b0c073a7749bf144c60a9"
+                "reference": "df455b7fef63b603af47580048c0529116c15db5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sil-org/idp-id-broker-php-client/zipball/6d1755d446ea4cb0fe0b0c073a7749bf144c60a9",
-                "reference": "6d1755d446ea4cb0fe0b0c073a7749bf144c60a9",
+                "url": "https://api.github.com/repos/sil-org/idp-id-broker-php-client/zipball/df455b7fef63b603af47580048c0529116c15db5",
+                "reference": "df455b7fef63b603af47580048c0529116c15db5",
                 "shasum": ""
             },
             "require": {
@@ -3850,10 +3850,10 @@
             ],
             "support": {
                 "issues": "https://github.com/sil-org/idp-id-broker-php-client/issues",
-                "source": "https://github.com/sil-org/idp-id-broker-php-client/tree/4.15.1"
+                "source": "https://github.com/sil-org/idp-id-broker-php-client/tree/4.15.2"
             },
-            "time": "2026-11-24T06:06:39+00:00",
-            "published-time": "2026-11-24T06:07:18+00:00"
+            "time": "2026-12-11T02:41:52+00:00",
+            "published-time": "2026-12-11T02:43:11+00:00"
         },
         {
             "name": "sil-org/php-array-dot-notation",
